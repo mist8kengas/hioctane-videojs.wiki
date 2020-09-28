@@ -1,14 +1,14 @@
 # HiOctane VideoJS 
 **HiOctane VideoJS** is a Javascript video player for HTML5
 
-Current Version **1.0.1**
+Current Version **1.0.2**
 
 
 ## Installation
 Use the public distribution version or download the [latest version](https://github.com/mist8kengas/hioctane-videojs/releases/latest) and add the **h-videojs** folder to your HTML webpage.
 
 ## Usage
-Add `id="h-video" class="h-video"` to your `<video>` element and add the following in your HTML page:
+Add `id="h-video"` to your `<video>` element and add the following in your HTML page:
 
 Online/Public Distribution Version:
 ```html
